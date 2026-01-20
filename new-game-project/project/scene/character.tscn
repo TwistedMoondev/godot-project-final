@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://bx770ao56vd7u"]
+
+[ext_resource type="Texture2D" uid="uid://dht1ya6bapv15" path="res://art/icon.svg" id="1_glpr6"]
+[ext_resource type="Script" uid="uid://dys6lw2e0vgya" path="res://scripts/character.gd" id="1_pjt0s"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_k8rrn"]
+radius = 56.0
+
+[node name="character" type="Node2D"]
+
+[node name="character" type="CharacterBody2D" parent="."]
+position = Vector2(-2, 0)
+script = ExtResource("1_pjt0s")
+
+[node name="Sprite2D" type="Sprite2D" parent="character"]
+position = Vector2(1, 1)
+rotation = -1.5708
+texture = ExtResource("1_glpr6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="character"]
+position = Vector2(-1, 0)
+shape = SubResource("CircleShape2D_k8rrn")
+
+[node name="Camera2D" type="Camera2D" parent="character"]
+position = Vector2(10, -1)
+
+[node name="Muzzle" type="Marker2D" parent="character"]
+position = Vector2(150, 0)

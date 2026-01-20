@@ -1,0 +1,56 @@
+[gd_scene load_steps=6 format=3 uid="uid://bdtbqypruu8ng"]
+
+[ext_resource type="PackedScene" uid="uid://bx770ao56vd7u" path="res://scene/character.tscn" id="2_v0l8b"]
+[ext_resource type="PackedScene" uid="uid://b6gipebgtc6hu" path="res://scene/wall.tscn" id="3_wp4xf"]
+[ext_resource type="PackedScene" uid="uid://cr1iujatyt368" path="res://scene/projectile.tscn" id="4_0ha60"]
+[ext_resource type="PackedScene" uid="uid://c3ktc3djfc078" path="res://scene/square_room.tscn" id="4_brvut"]
+[ext_resource type="PackedScene" uid="uid://chaoubggjjg4e" path="res://scene/orb.tscn" id="5_0ha60"]
+
+[node name="main" type="Node2D"]
+
+[node name="Node2D" parent="." instance=ExtResource("2_v0l8b")]
+z_index = -10
+position = Vector2(549, 276)
+
+[node name="Node2D2" parent="." instance=ExtResource("3_wp4xf")]
+position = Vector2(565, 499)
+
+[node name="Square_room" parent="." instance=ExtResource("4_brvut")]
+position = Vector2(1240, 263)
+rotation = 3.14159
+
+[node name="Node2D3" parent="." instance=ExtResource("3_wp4xf")]
+position = Vector2(570, 3)
+
+[node name="projectile" parent="." instance=ExtResource("4_0ha60")]
+position = Vector2(-279.606, 313.793)
+
+[node name="projectile2" parent="." instance=ExtResource("4_0ha60")]
+position = Vector2(-277.654, 276.702)
+
+[node name="projectile3" parent="." instance=ExtResource("4_0ha60")]
+position = Vector2(-277.654, 237.66)
+
+[node name="projectile4" parent="." instance=ExtResource("4_0ha60")]
+position = Vector2(-273.749, 214.234)
+
+[node name="projectile5" parent="." instance=ExtResource("4_0ha60")]
+position = Vector2(-281.558, 187.88)
+
+[node name="projectile6" parent="." instance=ExtResource("4_0ha60")]
+position = Vector2(-278.63, 157.622)
+
+[node name="projectile7" parent="." instance=ExtResource("4_0ha60")]
+position = Vector2(-278.63, 130.292)
+
+[node name="projectile8" parent="." instance=ExtResource("4_0ha60")]
+position = Vector2(-276.678, 96.1299)
+
+[node name="projectile9" parent="." instance=ExtResource("4_0ha60")]
+position = Vector2(-278.63, 60.9914)
+
+[node name="projectile10" parent="." instance=ExtResource("4_0ha60")]
+position = Vector2(-271.797, 32.6855)
+
+[node name="Node2D4" parent="." instance=ExtResource("5_0ha60")]
+position = Vector2(-764, 208)

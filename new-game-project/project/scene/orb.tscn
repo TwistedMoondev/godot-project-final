@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3 uid="uid://chaoubggjjg4e"]
+
+[ext_resource type="Texture2D" uid="uid://dht1ya6bapv15" path="res://art/icon.svg" id="1_ogqpy"]
+[ext_resource type="Script" uid="uid://b5uvn2ygy5kx7" path="res://scripts/orb.gd" id="1_xdlj8"]
+[ext_resource type="Script" uid="uid://clute3557a44i" path="res://ball.gd" id="3_s2b5y"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xdlj8"]
+radius = 8.544
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_00cv2"]
+radius = 16.2788
+
+[node name="Node2D" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+script = ExtResource("1_xdlj8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+scale = Vector2(1.01168, 1)
+shape = SubResource("CircleShape2D_xdlj8")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+modulate = Color(0.821214, 0.121968, 0.237124, 1)
+rotation = -1.5708
+scale = Vector2(0.401772, 0.402539)
+texture = ExtResource("1_ogqpy")
+
+[node name="Cast" type="Marker2D" parent="CharacterBody2D"]
+position = Vector2(50, 0)
+rotation = -1.5708
+scale = Vector2(10, 10)
+gizmo_extents = 14.0
+
+[node name="CharacterBody2D2" type="CharacterBody2D" parent="."]
+visible = false
+position = Vector2(-5.70667, 41.8161)
+script = ExtResource("3_s2b5y")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D2"]
+modulate = Color(0.980392, 0.741176, 0.219608, 0.745098)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_ogqpy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D2"]
+shape = SubResource("CircleShape2D_00cv2")

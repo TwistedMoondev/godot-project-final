@@ -1,0 +1,44 @@
+[gd_scene load_steps=5 format=3 uid="uid://6efhol2mr27u"]
+
+[ext_resource type="PackedScene" uid="uid://b65qlcqxpbey2" path="res://scenes/character.tscn" id="1_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://h4wdx1hae4x5" path="res://scenes/tile-long.tscn" id="2_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://d4f2se7yt72nj" path="res://scenes/tile.tscn" id="2_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://cjnu0dsno34c6" path="res://scenes/tile-tall.tscn" id="4_lbhrr"]
+
+[node name="game" type="Node2D"]
+
+[node name="Character" parent="." instance=ExtResource("1_yqjtg")]
+position = Vector2(395, 149)
+
+[node name="Node2D" parent="." instance=ExtResource("2_lbhrr")]
+position = Vector2(230, 283)
+
+[node name="Node2D2" parent="." instance=ExtResource("2_lbhrr")]
+position = Vector2(987, 295)
+
+[node name="tile" parent="." instance=ExtResource("2_lnu2h")]
+position = Vector2(523, 397)
+
+[node name="tile2" parent="." instance=ExtResource("2_lnu2h")]
+position = Vector2(732, 325)
+
+[node name="Node2D3" parent="." instance=ExtResource("2_lbhrr")]
+position = Vector2(223, 665)
+
+[node name="Node2D4" parent="." instance=ExtResource("2_lbhrr")]
+position = Vector2(709, 670)
+
+[node name="Node2D5" parent="." instance=ExtResource("2_lbhrr")]
+position = Vector2(1201, 669)
+
+[node name="Node2D6" parent="." instance=ExtResource("4_lbhrr")]
+position = Vector2(789, 552)
+
+[node name="Node2D7" parent="." instance=ExtResource("4_lbhrr")]
+position = Vector2(427, 528)
+
+[node name="tile3" parent="." instance=ExtResource("2_lnu2h")]
+position = Vector2(683, 526)
+
+[node name="tile4" parent="." instance=ExtResource("2_lnu2h")]
+position = Vector2(516, 628)

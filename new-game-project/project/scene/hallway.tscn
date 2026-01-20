@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://dtxchwwqai4xn"]
+
+[ext_resource type="PackedScene" uid="uid://b6gipebgtc6hu" path="res://scene/wall.tscn" id="1_lx8gx"]
+
+[node name="hallway" type="Node2D"]
+
+[node name="Node2D" parent="." instance=ExtResource("1_lx8gx")]
+position = Vector2(0, -300)
+
+[node name="Node2D2" parent="." instance=ExtResource("1_lx8gx")]
+position = Vector2(0, 300)

@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3 uid="uid://cr1iujatyt368"]
+
+[ext_resource type="Script" uid="uid://wriceuyfhmxl" path="res://scripts/character_body_2d.gd" id="1_u6xv6"]
+[ext_resource type="Texture2D" uid="uid://dht1ya6bapv15" path="res://art/icon.svg" id="2_c0tm2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u6xv6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c0tm2"]
+size = Vector2(14.1421, 14.1421)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ujo14"]
+size = Vector2(14, 14)
+
+[node name="projectile" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+script = ExtResource("1_u6xv6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(0.5, 1)
+shape = SubResource("RectangleShape2D_u6xv6")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+modulate = Color(0.203967, 0.184023, 0.913638, 1)
+rotation = 0.16057
+scale = Vector2(0.416, 0.4)
+skew = 1.23046
+texture = ExtResource("2_c0tm2")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(9, 0)
+rotation = 0.785398
+shape = SubResource("RectangleShape2D_c0tm2")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(-9, 0)
+rotation = 0.785398
+shape = SubResource("RectangleShape2D_ujo14")

@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://b6gipebgtc6hu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g5x00"]
+size = Vector2(680, 28)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_56od7"]
+size = Vector2(700, 50)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_g5x00")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+texture = SubResource("PlaceholderTexture2D_56od7")

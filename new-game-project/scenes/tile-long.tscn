@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://h4wdx1hae4x5"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_rqigu"]
+size = Vector2(500, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7u2w0"]
+size = Vector2(495, 46)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="CharacterBody2D2" type="CharacterBody2D" parent="."]
+safe_margin = 4.972
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D2"]
+texture = SubResource("PlaceholderTexture2D_rqigu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D2"]
+position = Vector2(-0.5, 0)
+shape = SubResource("RectangleShape2D_7u2w0")
+one_way_collision_margin = 0.0
